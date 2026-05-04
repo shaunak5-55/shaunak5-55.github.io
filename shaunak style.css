@@ -1,0 +1,86 @@
+/* Base Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 1. The "sunset tone" Background & Base Text */
+body {
+    background-color: #0f0814; /* Deep warm black */
+    background-image: 
+        radial-gradient(circle at 15% 50%, rgba(249, 115, 22, 0.12), transparent 40%), /* Soft Orange */
+        radial-gradient(circle at 85% 30%, rgba(217, 70, 239, 0.12), transparent 40%), /* Magenta */
+        radial-gradient(circle at 50% 80%, rgba(139, 92, 246, 0.1), transparent 40%);  /* Purple */
+    background-attachment: fixed;
+    color: #f8fafc;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+
+}
+
+/* 2. Split Layout Container */
+.split-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* 3. Left Sidebar - Fixed */
+.sidebar {
+    width: 35%;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    background-color: transparent; 
+    padding: 4rem;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.branding h1 { font-size: 3.5rem; line-height: 1.1; letter-spacing: -1px; margin-bottom: 0.5rem; }
+
+/* Updated Tagline Color to Emerald */
+.tagline { color: #10b981; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: 1rem; }
+
+.navigation ul { list-style: none; }
+.navigation li { margin-bottom: 1rem; }
+.navigation a { text-decoration: none; color: #94a3b8; font-size: 1.2rem; transition: color 0.3s ease; }
+.navigation a:hover { color: #ffffff; }
+
+.social-links a { text-decoration: none; color: #f8fafc; margin-right: 1rem; font-weight: 500; border-bottom: 1px solid rgba(255,255,255,0.3); transition: color 0.3s ease; }
+.social-links a:hover { color: #10b981; border-bottom-color: #10b981; }
+
+/* 4. Right Content - Scrolling */
+.content {
+    width: 65%;
+    padding: 4rem 8rem 4rem 4rem;
+}
+
+.section { padding: 4rem 0; min-height: 70vh; display: flex; flex-direction: column; justify-content: center; }
+
+h2 { font-size: 2.5rem; margin-bottom: 1.5rem; letter-spacing: -0.5px; }
+h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: #e2e8f0; }
+.lead-text { font-size: 1.5rem; color: #cbd5e1; max-width: 600px; margin-bottom: 3rem; line-height: 1.5; }
+
+/* Grids and Lists */
+.details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+.clean-list { list-style: none; color: #cbd5e1; }
+.clean-list li { padding-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); margin-bottom: 0.5rem; }
+.divider { border: 0; height: 1px; background: rgba(255, 255, 255, 0.08); margin: 2rem 0; }
+
+/* 5. Glass Effect for Project Cards */
+.project-list { display: flex; flex-direction: column; gap: 3rem; }
+.project-item {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.
